@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Expo / React Native
+.expo/
+.expo-shared/
+dist/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+android/
+ios/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+google-services.json
+GoogleService-Info.plist
+firebase-service-account.json
+
+# Database & Local Storage
+*.db
+*.sqlite
+*.sqlite3
+
+# Testing & Coverage
+coverage/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
